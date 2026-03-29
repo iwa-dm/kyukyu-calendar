@@ -227,7 +227,7 @@ let curDept=0;
 let staffNames = DEPARTMENTS.map(d=>Array.from({length:d.staffCount},(_,i)=>`スタッフ${i+1}`));
 let data = {}; // key: deptId_YYYY-MM-DD_staffIdx
 let emDate=null, emKey=null, selT='';
-const gasAvail = GAS_URL !== 'YOUR_GAS_URL_HERE';
+const gasAvail = GAS_URL !== 'https://script.google.com/macros/s/AKfycbyFOW9Sq0ANCjYLjkcHo7UqQdFtyruVSLZckGW5tnQmgwvyLNsK0Ww5g7svWzOAAMit/exec';
 
 function pad(n){return String(n).padStart(2,'0');}
 function dk(y,m,d){return `${y}-${pad(m+1)}-${pad(d)}`;}
