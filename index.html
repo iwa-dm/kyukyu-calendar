@@ -209,7 +209,7 @@ select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.o
 // =============================================
 // ★ここを自分の設定に書き換えてください★
 // =============================================
-const GAS_URL = 'YOUR_GAS_URL_HERE';
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbyFOW9Sq0ANCjYLjkcHo7UqQdFtyruVSLZckGW5tnQmgwvyLNsK0Ww5g7svWzOAAMit/exec';
 
 const DEPARTMENTS = [
   { id: 'dept1', name: '営業部', color: '#185FA5', staffCount: 9 },
@@ -227,7 +227,7 @@ let curDept=0;
 let staffNames = DEPARTMENTS.map(d=>Array.from({length:d.staffCount},(_,i)=>`スタッフ${i+1}`));
 let data = {}; // key: deptId_YYYY-MM-DD_staffIdx
 let emDate=null, emKey=null, selT='';
-const gasAvail = GAS_URL !== 'https://script.google.com/macros/s/AKfycbyFOW9Sq0ANCjYLjkcHo7UqQdFtyruVSLZckGW5tnQmgwvyLNsK0Ww5g7svWzOAAMit/exec';
+const gasAvail = GAS_URL !== 'YOUR_GAS_URL_HERE';
 
 function pad(n){return String(n).padStart(2,'0');}
 function dk(y,m,d){return `${y}-${pad(m+1)}-${pad(d)}`;}
